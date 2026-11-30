@@ -2,11 +2,11 @@
 
 #### What's keeping me busy:
 
-1. Am in Abu Dhabi building a new B2C venture (in stealth), after leaving my product leadership role at Habitto in Japan.
-2. Researching the world of ultrafast inference, full duplex conversational agents, techniques for specialization of intelligence.
-3. Studying the evolution of UI and UX in the personal agents space.
+1. Am in Abu Dhabi building a new B2C venture (in stealth), after leaving my product leadership role at [Habitto](https://www.habitto.com/) in Japan.
+2. Researching the world of [disaggregated and ultrafast inference](https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference), [full duplex conversational agents](https://research.nvidia.com/labs/amri/projects/video-fdb/), techniques for specialization of intelligence in finance.
+3. Studying the evolution of UI and UX in the [personal agents](https://assistantbenchmark.com/) space.
 
 #### Reach me at:
 
-- Abu Dhabi (ADGM and MiZa areas)
+- 📍 Abu Dhabi ([ADGM](https://www.adgm.com/) and [MiZa](https://www.miza.ae/) areas)
 - 💬 [X/Twitter](https://x.com/andregoiano)
