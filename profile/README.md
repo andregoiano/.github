@@ -9,5 +9,5 @@
 
 #### Reach me at:
 
-- 📍 Abu Dhabi ([ADGM](https://www.adgm.com/) and [MiZa](https://www.miza.ae/) areas)
+- 📍 Abu Dhabi ([ADGM](https://www.adgm.com/), [MBZUAI](https://mbzuai.ac.ae/) and [MiZa](https://www.miza.ae/) areas)
 - 💬 [X/Twitter](https://x.com/andregoiano)
