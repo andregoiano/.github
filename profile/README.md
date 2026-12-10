@@ -11,5 +11,5 @@
 #### Reach me at:
 
 - 📍 Abu Dhabi ([ADGM](https://www.adgm.com/), [MBZUAI](https://mbzuai.ac.ae/) and [MiZa](https://www.miza.ae/) areas)
-- Claude
+- 👾 Claude [@mecenato](https://claude.ai/u/mecenato)
 - 💬 [X/Twitter](https://x.com/andregoiano)
